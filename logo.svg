@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 90" role="img" aria-labelledby="title desc">
+  <title id="title">ARYAN INOVEXA</title>
+  <desc id="desc">Geometric emerald green A mark with a cyan crossbar and ARYAN INOVEXA wordmark.</desc>
+  <g transform="translate(2 4)">
+    <path d="M2 72 31 10h9l30 62H58L35 29 13 72Z" fill="none" stroke="#00e89a" stroke-width="4" stroke-linejoin="miter"/>
+    <path d="M24 53 35 34 46 53Z" fill="none" stroke="#00e89a" stroke-width="2.5" stroke-linejoin="miter"/>
+    <path d="M20 57h39l-6 7H16Z" fill="#00d9e8"/>
+  </g>
+  <text x="88" y="56" fill="#eafff4" font-family="Arial, Helvetica, sans-serif" font-size="39" font-weight="700" letter-spacing="-1">ARYAN <tspan fill="#00ff9c">INOVEXA</tspan></text>
+</svg>
