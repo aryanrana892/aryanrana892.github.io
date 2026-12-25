@@ -552,7 +552,7 @@ document.getElementById("signupForm").addEventListener("submit",async e=>{
   const confirm=document.getElementById("signupConfirm").value;
 
   if(password!==confirm){showMessage("Passwords do not match.","error");return}
-  if(password.length<12){showMessage("Use at least 12 characters.","error");return}
+  if(password.length<8){showMessage("Use at least 8 characters.","error");return}
 
   button.disabled=true;
   showMessage("Creating your account...");
@@ -861,14 +861,14 @@ const recoveryForm=document.createElement("form");
 recoveryForm.id="newPasswordForm";
 recoveryForm.className="hidden";
 recoveryForm.innerHTML=
-  "<div class='auth-field'><label for='newPassword'>NEW PASSWORD (MINIMUM 12 CHARACTERS)</label><input id='newPassword' type='password' minlength='12' required autocomplete='new-password'></div>"+
+  "<div class='auth-field'><label for='newPassword'>NEW PASSWORD (MINIMUM 8 CHARACTERS)</label><input id='newPassword' type='password' minlength='8' required autocomplete='new-password'></div>"+
   "<button class='auth-submit' type='submit'>UPDATE PASSWORD</button>";
 document.getElementById("authForms").appendChild(recoveryForm);
 
 recoveryForm.addEventListener("submit",async e=>{
   e.preventDefault();
   const password=document.getElementById("newPassword").value;
-  if(password.length<12){showMessage("Use at least 12 characters.","error");return}
+  if(password.length<8){showMessage("Use at least 8 characters.","error");return}
   const {error}=await supabaseClient.auth.updateUser({password});
   if(error){showMessage(error.message,"error");return}
   showMessage("Password updated. You can now use your new password.");
