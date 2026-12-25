@@ -2,1345 +2,883 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aryan Inovexa | Cybersecurity & Digital Solutions</title>
 
-  <title>Aryan Inovexa | Official Cybersecurity & Digital Solutions Brand</title>
-
-  <!-- ARYAN INOVEXA FAVICON -->
 <link rel="icon" type="image/png" sizes="96x96" href="/favicon.png">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
-<link rel="apple-touch-icon" sizes="180x180" href="/favicon.png">
-
-  <!-- BASIC SEO -->
-  <meta name="application-name" content="Aryan Inovexa">
-  <meta name="description" content="Aryan Inovexa is an independent digital technology brand founded by Aryan Rana, exploring cybersecurity, ethical OSINT, Python development, AI automation and modern web development.">
-  <meta name="author" content="Aryan Rana">
-  <meta name="robots" content="index, follow, max-image-preview:large">
-  <meta name="googlebot" content="index, follow, max-image-preview:large">
-  <meta name="theme-color" content="#050807">
-
-  <meta name="keywords" content="Aryan Inovexa, Aryan Rana, Cybersecurity, Digital Solutions, Website Development, Ethical OSINT, Python Development, AI Automation">
-
-  <!-- CANONICAL URL -->
-  <link rel="canonical" href="https://aryanrana892.github.io/">
-
-  <!-- OPEN GRAPH -->
-  <meta property="og:type" content="website">
-  <meta property="og:title" content="Aryan Inovexa | Official Website">
-  <meta property="og:description" content="Official website of Aryan Inovexa, an independent digital technology brand founded by Aryan Rana.">
-  <meta property="og:url" content="https://aryanrana892.github.io/">
-  <meta property="og:site_name" content="Aryan Inovexa">
-  <meta property="og:locale" content="en_IN">
-  <meta property="og:image" content="https://aryanrana892.github.io/logo.svg">
-  <meta property="og:image:alt" content="Aryan Inovexa Official Logo">
-
-  <!-- TWITTER / X -->
-  <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="Aryan Inovexa | Official Website">
-  <meta name="twitter:description" content="Cybersecurity, digital technology, web development and innovation by Aryan Rana.">
-  <meta name="twitter:image" content="https://aryanrana892.github.io/logo.svg">
-
-  <!-- GOOGLE BRAND IDENTITY: STRUCTURED DATA -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "WebSite",
-        "@id": "https://aryanrana892.github.io/#website",
-        "url": "https://aryanrana892.github.io/",
-        "name": "Aryan Inovexa",
-        "alternateName": "Aryan Inovexa by Aryan Rana",
-        "description": "Official website of Aryan Inovexa, an independent digital technology brand founded by Aryan Rana.",
-        "publisher": {
-          "@id": "https://aryanrana892.github.io/#organization"
-        },
-        "inLanguage": "en-IN"
-      },
-      {
-        "@type": "Organization",
-        "@id": "https://aryanrana892.github.io/#organization",
-        "name": "Aryan Inovexa",
-        "alternateName": "Aryan Inovexa by Aryan Rana",
-        "url": "https://aryanrana892.github.io/",
-        "description": "Aryan Inovexa is an independent digital technology brand founded by Aryan Rana, focused on cybersecurity, website development, ethical OSINT, Python development, AI automation and digital innovation.",
-        "logo": {
-          "@type": "ImageObject",
-          "@id": "https://aryanrana892.github.io/#logo",
-          "url": "https://aryanrana892.github.io/logo.svg",
-          "contentUrl": "https://aryanrana892.github.io/logo.svg",
-          "caption": "Aryan Inovexa Official Logo"
-        },
-        "founder": {
-          "@id": "https://aryanrana892.github.io/#founder"
-        },
-        "knowsAbout": [
-          "Cybersecurity",
-          "Website Development",
-          "Open Source Intelligence",
-          "Python Development",
-          "Artificial Intelligence",
-          "Digital Solutions"
-        ]
-      },
-      {
-        "@type": "Person",
-        "@id": "https://aryanrana892.github.io/#founder",
-        "name": "Aryan Rana",
-        "url": "https://aryanrana892.github.io/",
-        "jobTitle": "Founder of Aryan Inovexa",
-        "worksFor": {
-          "@id": "https://aryanrana892.github.io/#organization"
-        },
-        "sameAs": [
-          "https://github.com/aryanrana892",
-          "https://www.linkedin.com/in/aryan-rana-14b537412/"
-        ],
-        "knowsAbout": [
-          "Cybersecurity",
-          "Networking",
-          "Linux",
-          "Python Development",
-          "Web Development",
-          "Open Source Intelligence",
-          "Artificial Intelligence"
-        ]
-      }
-    ]
-  }
-  </script>
-
-  <style>
-    :root {
-      --bg: #050807;
-      --panel: #0a110e;
-      --panel2: #0d1712;
-      --green: #00ff9c;
-      --cyan: #00d9ff;
-      --text: #eafff4;
-      --muted: #8da69a;
-      --border: rgba(0,255,156,.19);
-    }
-
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-    }
-
-    html {
-      scroll-behavior: smooth;
-    }
-
-    body {
-      background: var(--bg);
-      color: var(--text);
-      font-family: Arial, Helvetica, sans-serif;
-      line-height: 1.7;
-      overflow-x: hidden;
-    }
-
-    a {
-      text-decoration: none;
-      color: inherit;
-    }
-
-    ::selection {
-      background: var(--green);
-      color: #00140b;
-    }
-
-    body::before {
-      content: "";
-      position: fixed;
-      inset: 0;
-      z-index: -2;
-      pointer-events: none;
-      background:
-        radial-gradient(ellipse at 15% 20%, rgba(0,255,156,.10), transparent 40%),
-        radial-gradient(ellipse at 85% 70%, rgba(0,217,255,.07), transparent 40%);
-    }
-
-    .grid-bg {
-      position: fixed;
-      inset: 0;
-      z-index: -1;
-      pointer-events: none;
-      opacity: .12;
-      background-image:
-        linear-gradient(rgba(0,255,156,.12) 1px, transparent 1px),
-        linear-gradient(90deg, rgba(0,255,156,.12) 1px, transparent 1px);
-      background-size: 45px 45px;
-      mask-image: linear-gradient(to bottom, black, transparent 90%);
-    }
-
-    /* NAVIGATION */
-
-    header {
-      position: sticky;
-      top: 0;
-      z-index: 100;
-      background: rgba(5,8,7,.94);
-      backdrop-filter: blur(15px);
-      border-bottom: 1px solid var(--border);
-    }
-
-    nav {
-      max-width: 1200px;
-      margin: auto;
-      padding: 17px 24px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 20px;
-    }
-
-    .logo {
-      display: flex;
-      align-items: center;
-      white-space: nowrap;
-      flex-shrink: 0;
-    }
-
-    .logo-full {
-      display: block;
-      width: 265px;
-      height: auto;
-    }
-
-    .nav-links {
-      display: flex;
-      gap: 26px;
-      font-size: 12px;
-      color: var(--muted);
-    }
-
-    .nav-links a {
-      transition: .25s;
-    }
-
-    .nav-links a:hover {
-      color: var(--green);
-    }
-
-    .nav-btn {
-      border: 1px solid var(--green);
-      padding: 9px 15px;
-      color: var(--green);
-      font-size: 11px;
-      font-weight: bold;
-      letter-spacing: .5px;
-      transition: .3s;
-      white-space: nowrap;
-    }
-
-    .nav-btn:hover {
-      background: var(--green);
-      color: #00140b;
-    }
-
-    /* HERO */
-
-    .hero {
-      max-width: 1200px;
-      min-height: 650px;
-      margin: auto;
-      padding: 75px 24px 60px;
-      display: grid;
-      grid-template-columns: 1.1fr .9fr;
-      align-items: center;
-      gap: 55px;
-    }
-
-    .eyebrow {
-      display: inline-flex;
-      align-items: center;
-      gap: 10px;
-      color: var(--green);
-      border: 1px solid var(--border);
-      background: rgba(0,255,156,.04);
-      padding: 8px 13px;
-      font-size: 10px;
-      letter-spacing: 1.6px;
-      margin-bottom: 25px;
-    }
-
-    .live-dot {
-      width: 7px;
-      height: 7px;
-      background: var(--green);
-      box-shadow: 0 0 12px var(--green);
-      animation: pulse 1.5s infinite;
-    }
-
-    h1 {
-      font-size: clamp(43px, 6vw, 76px);
-      line-height: 1.08;
-      letter-spacing: -3px;
-      margin-bottom: 23px;
-    }
-
-    h1 span {
-      color: var(--green);
-      text-shadow: 0 0 30px rgba(0,255,156,.25);
-    }
-
-    .hero-description {
-      color: var(--muted);
-      font-size: 15px;
-      max-width: 530px;
-      margin-bottom: 30px;
-    }
-
-    .hero-buttons {
-      display: flex;
-      gap: 13px;
-      flex-wrap: wrap;
-    }
-
-    .btn {
-      display: inline-block;
-      padding: 13px 21px;
-      font-size: 12px;
-      font-weight: bold;
-      letter-spacing: .4px;
-      transition: .3s;
-      border: 1px solid transparent;
-    }
-
-    .btn-primary {
-      background: var(--green);
-      color: #00140b;
-    }
-
-    .btn-primary:hover {
-      box-shadow: 0 0 25px rgba(0,255,156,.35);
-      transform: translateY(-3px);
-    }
-
-    .btn-secondary {
-      border-color: var(--border);
-      color: var(--text);
-    }
-
-    .btn-secondary:hover {
-      border-color: var(--green);
-      color: var(--green);
-      transform: translateY(-3px);
-    }
-
-    /* TERMINAL */
-
-    .terminal {
-      background: rgba(9,17,14,.96);
-      border: 1px solid rgba(0,255,156,.28);
-      overflow: hidden;
-      box-shadow: 0 0 55px rgba(0,255,156,.07);
-      animation: floatPanel 6s ease-in-out infinite;
-    }
-
-    .terminal-top {
-      background: #101b16;
-      padding: 14px 17px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      border-bottom: 1px solid var(--border);
-      font-size: 11px;
-      color: var(--muted);
-    }
-
-    .dots {
-      display: flex;
-      gap: 6px;
-    }
-
-    .dots i {
-      width: 8px;
-      height: 8px;
-      display: block;
-      background: #ff5f57;
-    }
-
-    .dots i:nth-child(2) {
-      background: #febc2e;
-    }
-
-    .dots i:nth-child(3) {
-      background: #28c840;
-    }
-
-    .terminal-body {
-      padding: 27px 22px;
-      min-height: 290px;
-      font-family: monospace;
-      font-size: 12px;
-      line-height: 2.2;
-      overflow-wrap: anywhere;
-    }
-
-    .terminal-title {
-      color: var(--green);
-      font-size: 14px;
-      margin-bottom: 16px;
-    }
-
-    .command {
-      color: var(--cyan);
-    }
-
-    .success {
-      color: var(--green);
-    }
-
-    .terminal-footer {
-      border-top: 1px solid var(--border);
-      padding: 12px 20px;
-      display: flex;
-      justify-content: space-between;
-      color: var(--muted);
-      font-size: 10px;
-    }
-
-    /* GENERAL SECTIONS */
-
-    section {
-      max-width: 1200px;
-      margin: auto;
-      padding: 55px 24px;
-      scroll-margin-top: 80px;
-    }
-
-    .section-tag {
-      color: var(--green);
-      text-transform: uppercase;
-      letter-spacing: 3px;
-      font-size: 10px;
-      font-weight: bold;
-      margin-bottom: 13px;
-    }
-
-    .section-title {
-      font-size: clamp(29px, 4vw, 44px);
-      line-height: 1.2;
-      margin-bottom: 16px;
-      letter-spacing: -.8px;
-    }
-
-    .section-desc {
-      color: var(--muted);
-      max-width: 650px;
-      font-size: 14px;
-    }
-
-    /* SERVICES */
-
-    .services-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 18px;
-      margin-top: 27px;
-    }
-
-    .service-card {
-      padding: 27px 23px;
-      border: 1px solid var(--border);
-      background: linear-gradient(145deg, #0d1712, #080d0b);
-      transition: .35s;
-      position: relative;
-      overflow: hidden;
-    }
-
-    .service-card:hover {
-      transform: translateY(-6px);
-      border-color: rgba(0,255,156,.65);
-      box-shadow: 0 12px 35px rgba(0,255,156,.07);
-    }
-
-    .service-icon {
-      width: 43px;
-      height: 43px;
-      display: grid;
-      place-items: center;
-      border: 1px solid var(--border);
-      color: var(--green);
-      font-family: monospace;
-      font-size: 19px;
-      margin-bottom: 19px;
-    }
-
-    .service-card h3 {
-      font-size: 17px;
-      margin-bottom: 10px;
-    }
-
-    .service-card p {
-      color: var(--muted);
-      font-size: 12px;
-      line-height: 1.9;
-    }
-
-    /* ABOUT / FOUNDER */
-
-    .about-layout {
-      margin-top: 27px;
-      display: grid;
-      grid-template-columns: 1.15fr .85fr;
-      gap: 25px;
-    }
-
-    .about-main {
-      background: var(--panel);
-      border: 1px solid var(--border);
-      padding: 35px;
-    }
-
-    .founder-label {
-      display: inline-block;
-      padding: 6px 10px;
-      background: rgba(0,255,156,.07);
-      border-left: 2px solid var(--green);
-      color: var(--green);
-      font-size: 10px;
-      letter-spacing: 1px;
-      margin-bottom: 20px;
-    }
-
-    .about-main h3 {
-      font-size: 26px;
-      line-height: 1.35;
-      margin-bottom: 18px;
-    }
-
-    .about-main h3 span {
-      color: var(--green);
-    }
-
-    .about-main p {
-      color: var(--muted);
-      font-size: 13px;
-      line-height: 2;
-      margin-bottom: 14px;
-    }
-
-    .about-side {
-      display: grid;
-      gap: 15px;
-    }
-
-    .info-box {
-      border: 1px solid var(--border);
-      background: var(--panel);
-      padding: 20px;
-      transition: .3s;
-    }
-
-    .info-box:hover {
-      border-color: var(--green);
-    }
-
-    .info-box span {
-      color: var(--green);
-      font-family: monospace;
-      font-size: 11px;
-      display: block;
-      margin-bottom: 7px;
-    }
-
-    .info-box h4 {
-      font-size: 15px;
-      margin-bottom: 5px;
-    }
-
-    .info-box p {
-      color: var(--muted);
-      font-size: 11px;
-    }
-
-    /* EXPERTISE */
-
-    .expertise-grid {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 15px;
-      margin-top: 27px;
-    }
-
-    .expertise-item {
-      background: rgba(0,255,156,.025);
-      border: 1px solid var(--border);
-      padding: 18px 20px;
-    }
-
-    .expertise-item strong {
-      color: var(--green);
-      font-size: 13px;
-      display: block;
-      margin-bottom: 5px;
-    }
-
-    .expertise-item p {
-      color: var(--muted);
-      font-size: 12px;
-    }
-
-    /* APPROACH */
-
-    .process-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 18px;
-      margin-top: 27px;
-    }
-
-    .process-card {
-      border-left: 2px solid var(--green);
-      padding: 20px;
-      background: rgba(0,255,156,.035);
-    }
-
-    .process-card strong {
-      display: block;
-      color: var(--green);
-      font-family: monospace;
-      font-size: 12px;
-      margin-bottom: 9px;
-    }
-
-    .process-card h3 {
-      font-size: 16px;
-      margin-bottom: 7px;
-    }
-
-    .process-card p {
-      color: var(--muted);
-      font-size: 12px;
-    }
-
-    .security-note {
-      margin-top: 22px;
-      padding: 17px 19px;
-      border: 1px solid rgba(0,217,255,.2);
-      color: var(--muted);
-      font-size: 12px;
-      background: rgba(0,217,255,.035);
-    }
-
-    .security-note strong {
-      color: var(--cyan);
-    }
-
-    /* CONNECT */
-
-    .connect-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 15px;
-      margin-top: 27px;
-    }
-
-    .connect-card {
-      padding: 24px;
-      min-height: 100px;
-      background: var(--panel);
-      border: 1px solid var(--border);
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 15px;
-      transition: .3s;
-    }
-
-    .connect-card:hover {
-      border-color: var(--green);
-      transform: translateY(-4px);
-    }
-
-    .connect-card h3 {
-      font-size: 16px;
-      margin-bottom: 5px;
-    }
-
-    .connect-card p {
-      color: var(--muted);
-      font-size: 11px;
-    }
-
-    .connect-arrow {
-      color: var(--green);
-      font-size: 22px;
-    }
-
-    /* CONTACT */
-
-    .contact-box {
-      text-align: center;
-      border: 1px solid rgba(0,255,156,.3);
-      background: radial-gradient(ellipse at center, rgba(0,255,156,.08), #080d0b 75%);
-      padding: 42px 25px;
-    }
-
-    .contact-box h2 {
-      font-size: clamp(28px, 4vw, 44px);
-      line-height: 1.3;
-      margin-bottom: 15px;
-    }
-
-    .contact-box h2 span {
-      color: var(--green);
-    }
-
-    .contact-box p {
-      color: var(--muted);
-      font-size: 13px;
-      margin-bottom: 0;
-    }
-
-    /* FOOTER */
-
-    footer {
-      border-top: 1px solid var(--border);
-      padding: 27px 20px;
-      text-align: center;
-      color: var(--muted);
-      font-size: 11px;
-    }
-
-    footer span {
-      color: var(--green);
-    }
-
-    /* ANIMATIONS */
-
-    @keyframes pulse {
-      50% {
-        opacity: .35;
-      }
-    }
-
-    @keyframes floatPanel {
-      0%, 100% {
-        transform: translateY(0);
-      }
-      50% {
-        transform: translateY(-9px);
-      }
-    }
-
-    /* TABLET */
-
-    @media(max-width: 850px) {
-      .hero {
-        grid-template-columns: 1fr;
-        padding-top: 65px;
-        gap: 40px;
-      }
-
-      .services-grid {
-        grid-template-columns: repeat(2, 1fr);
-      }
-
-      .about-layout {
-        grid-template-columns: 1fr;
-      }
-
-      .process-grid {
-        grid-template-columns: 1fr;
-      }
-
-      .connect-grid {
-        grid-template-columns: repeat(2, 1fr);
-      }
-    }
-
-    /* MOBILE */
-
-    @media(max-width: 550px) {
-      nav {
-        padding: 14px 15px;
-      }
-
-      .logo-full {
-        width: 200px;
-      }
-
-      .nav-links {
-        display: none;
-      }
-
-      .nav-btn {
-        padding: 8px 10px;
-        font-size: 9px;
-      }
-
-      .hero {
-        padding: 55px 18px 40px;
-      }
-
-      h1 {
-        letter-spacing: -2px;
-      }
-
-      section {
-        padding: 42px 18px;
-      }
-
-      .services-grid {
-        grid-template-columns: 1fr;
-      }
-
-      .expertise-grid {
-        grid-template-columns: 1fr;
-      }
-
-      .about-main {
-        padding: 23px;
-      }
-
-      .connect-grid {
-        grid-template-columns: 1fr;
-      }
-
-      .connect-card {
-        min-height: 85px;
-        padding: 18px;
-      }
-
-      .contact-box {
-        padding: 35px 18px;
-      }
-
-      .terminal-body {
-        font-size: 11px;
-        padding: 22px 15px;
-      }
-
-      .btn {
-        padding: 12px 16px;
-        font-size: 11px;
-      }
-    }
-
-    /* ACCESSIBILITY */
-
-    @media(prefers-reduced-motion: reduce) {
-      *, *::before, *::after {
-        animation: none !important;
-        scroll-behavior: auto !important;
-        transition: none !important;
-      }
-    }
-  </style>
+<link rel="apple-touch-icon" href="/favicon.png">
+
+<meta name="description" content="Aryan Inovexa is an independent digital technology brand exploring cybersecurity, web development, AI automation and digital innovation.">
+<meta name="author" content="Aryan Rana">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#050807">
+<link rel="canonical" href="https://aryanrana892.github.io/">
+
+<meta property="og:title" content="Aryan Inovexa | Official Website">
+<meta property="og:description" content="Cybersecurity, technology and digital innovation.">
+<meta property="og:url" content="https://aryanrana892.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://aryanrana892.github.io/logo.svg">
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+<style>
+:root{
+--bg:#050807;--panel:#0a110e;--panel2:#0d1712;
+--green:#00ff9c;--cyan:#00d9ff;
+--text:#eafff4;--muted:#8da69a;
+--border:rgba(0,255,156,.19);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+background:var(--bg);color:var(--text);
+font-family:Arial,Helvetica,sans-serif;
+line-height:1.7;overflow-x:hidden
+}
+a{text-decoration:none;color:inherit}
+button,input,textarea,select{font:inherit}
+button{cursor:pointer}
+::selection{background:var(--green);color:#00140b}
+body:before{
+content:"";position:fixed;inset:0;z-index:-2;pointer-events:none;
+background:radial-gradient(ellipse at 15% 20%,rgba(0,255,156,.10),transparent 40%),
+radial-gradient(ellipse at 85% 70%,rgba(0,217,255,.07),transparent 40%)
+}
+.grid-bg{
+position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:.12;
+background-image:linear-gradient(rgba(0,255,156,.12) 1px,transparent 1px),
+linear-gradient(90deg,rgba(0,255,156,.12) 1px,transparent 1px);
+background-size:45px 45px
+}
+header{
+position:sticky;top:0;z-index:100;
+background:rgba(5,8,7,.96);backdrop-filter:blur(15px);
+border-bottom:1px solid var(--border)
+}
+nav{
+max-width:1200px;margin:auto;padding:15px 24px;
+display:flex;align-items:center;justify-content:space-between;gap:15px
+}
+.logo-full{width:245px;height:auto;display:block}
+.nav-links{display:flex;gap:22px;font-size:12px;color:var(--muted)}
+.nav-links a:hover{color:var(--green)}
+.nav-btn,.btn{
+display:inline-block;border:1px solid var(--green);
+padding:10px 17px;color:var(--green);
+font-size:11px;font-weight:bold;letter-spacing:.6px;
+background:transparent;transition:.25s
+}
+.nav-btn:hover,.btn:hover{background:var(--green);color:#00140b}
+.hero{
+max-width:1200px;min-height:620px;margin:auto;padding:75px 24px;
+display:grid;grid-template-columns:1.1fr .9fr;
+align-items:center;gap:45px
+}
+.eyebrow,.section-tag{
+color:var(--green);font-size:10px;letter-spacing:2px;
+margin-bottom:20px
+}
+h1{font-size:clamp(43px,6vw,76px);line-height:1.08;letter-spacing:-3px;margin-bottom:22px}
+h1 span,.green{color:var(--green)}
+.hero-description,.section-desc{color:var(--muted);font-size:14px;max-width:650px;margin-bottom:25px}
+.hero-buttons{display:flex;gap:12px;flex-wrap:wrap}
+.btn-primary{background:var(--green);color:#00140b}
+.btn-secondary{border-color:var(--border);color:var(--text)}
+.terminal{
+background:var(--panel);border:1px solid rgba(0,255,156,.28);
+box-shadow:0 0 55px rgba(0,255,156,.07);overflow:hidden
+}
+.terminal-top,.terminal-footer{
+background:#101b16;padding:13px 17px;display:flex;
+justify-content:space-between;color:var(--muted);font-size:11px
+}
+.terminal-body{padding:25px;font:12px/2 monospace;overflow-wrap:anywhere}
+.terminal-title,.success{color:var(--green)}
+.command{color:var(--cyan)}
+section{max-width:1200px;margin:auto;padding:55px 24px;scroll-margin-top:80px}
+.section-title{font-size:clamp(29px,4vw,44px);line-height:1.2;margin-bottom:15px}
+.services-grid,.connect-grid{
+display:grid;grid-template-columns:repeat(3,1fr);gap:17px;margin-top:28px
+}
+.service-card,.info-box,.expertise-item,.connect-card,.process-card,.about-main{
+background:var(--panel);border:1px solid var(--border);padding:24px;transition:.25s
+}
+.service-card:hover,.info-box:hover,.connect-card:hover{border-color:var(--green);transform:translateY(-4px)}
+.service-icon{color:var(--green);font-size:23px;margin-bottom:12px}
+.service-card h3{font-size:17px;margin-bottom:9px}
+.service-card p,.info-box p,.expertise-item p,.process-card p,.about-main p,.connect-card p{
+color:var(--muted);font-size:12px;line-height:1.9
+}
+.about-layout{display:grid;grid-template-columns:1.15fr .85fr;gap:20px;margin-top:25px}
+.about-main h3{font-size:25px;margin-bottom:17px}
+.about-main p{margin-bottom:13px}
+.about-side{display:grid;gap:12px}
+.info-box span,.process-card strong{display:block;color:var(--green);font-size:11px;margin-bottom:7px}
+.expertise-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:25px}
+.expertise-item strong{color:var(--green);font-size:13px}
+.process-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;margin-top:25px}
+.process-card{border-left:2px solid var(--green)}
+.security-note{margin-top:20px;padding:17px;border:1px solid rgba(0,217,255,.2);color:var(--muted);font-size:12px}
+.security-note strong{color:var(--cyan)}
+.connect-card{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.connect-card h3{font-size:16px}
+.connect-arrow{color:var(--green);font-size:22px}
+.contact-box{
+text-align:center;border:1px solid rgba(0,255,156,.3);
+background:radial-gradient(ellipse at center,rgba(0,255,156,.08),#080d0b 75%);
+padding:45px 20px
+}
+.contact-box h2{font-size:clamp(28px,4vw,44px);line-height:1.3;margin-bottom:14px}
+.contact-box p{color:var(--muted);font-size:13px}
+footer{border-top:1px solid var(--border);padding:25px;text-align:center;color:var(--muted);font-size:11px}
+footer span{color:var(--green)}
+
+/* AUTHENTICATION */
+.auth-overlay{
+position:fixed;inset:0;z-index:500;
+background:rgba(0,0,0,.88);backdrop-filter:blur(10px);
+display:none;align-items:center;justify-content:center;
+padding:18px;overflow-y:auto
+}
+.auth-overlay.active{display:flex}
+.auth-box{
+width:100%;max-width:440px;background:#08110d;
+border:1px solid rgba(0,255,156,.4);
+padding:30px;position:relative;
+box-shadow:0 0 45px rgba(0,255,156,.08)
+}
+.auth-close{
+position:absolute;right:15px;top:10px;
+border:0;background:none;color:var(--muted);font-size:25px
+}
+.auth-logo{width:190px;max-width:75%;margin:0 auto 20px;display:block}
+.auth-box h2{text-align:center;font-size:25px;margin-bottom:5px}
+.auth-sub{text-align:center;color:var(--muted);font-size:12px;margin-bottom:22px}
+.auth-field{margin-bottom:15px}
+.auth-field label{display:block;color:var(--green);font-size:11px;margin-bottom:6px}
+.auth-field input,.auth-field textarea,.auth-field select{
+width:100%;padding:12px;background:#050907;
+border:1px solid var(--border);color:var(--text);outline:none
+}
+.auth-field input:focus,.auth-field textarea:focus{border-color:var(--green)}
+.auth-submit{
+width:100%;padding:13px;background:var(--green);
+color:#00140b;border:0;font-weight:bold;letter-spacing:1px
+}
+.auth-submit:disabled{opacity:.5;cursor:not-allowed}
+.auth-switch{text-align:center;color:var(--muted);font-size:12px;margin-top:17px}
+.auth-switch button,.text-button{
+color:var(--green);background:none;border:0;text-decoration:underline
+}
+.auth-message{font-size:12px;text-align:center;margin:12px 0;overflow-wrap:anywhere}
+.auth-message.error{color:#ff7777}
+.auth-message.ok{color:var(--green)}
+.hidden{display:none!important}
+
+/* DASHBOARD */
+#dashboard{display:none;max-width:1200px;margin:auto;padding:35px 20px 70px}
+.dash-top{
+display:flex;justify-content:space-between;align-items:center;
+gap:15px;flex-wrap:wrap;border-bottom:1px solid var(--border);
+padding-bottom:20px;margin-bottom:25px
+}
+.dash-top h2{font-size:25px}
+.dash-top p{font-size:12px;color:var(--muted)}
+.dash-actions{display:flex;gap:10px;flex-wrap:wrap}
+.dash-btn{
+border:1px solid var(--green);background:transparent;color:var(--green);
+padding:9px 13px;font-size:11px
+}
+.dash-btn:hover{background:var(--green);color:#00140b}
+.dash-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:17px}
+.dash-card{background:var(--panel);border:1px solid var(--border);padding:20px;min-width:0}
+.dash-card h3{color:var(--green);font-size:15px;margin-bottom:14px}
+.dash-item{border-top:1px solid var(--border);padding:12px 0;font-size:13px;overflow-wrap:anywhere}
+.dash-item small{display:block;color:var(--muted);font-size:11px}
+.dash-form{margin-top:12px}
+.dash-form input,.dash-form textarea,.dash-form select{
+width:100%;margin-bottom:10px;padding:11px;background:#050907;
+border:1px solid var(--border);color:var(--text)
+}
+.dash-form textarea{min-height:75px;resize:vertical}
+.dash-status{color:var(--muted);font-size:12px;margin:10px 0}
+.dashboard-notice{
+padding:14px;border:1px solid var(--border);color:var(--muted);
+font-size:12px;margin-bottom:18px
+}
+@media(max-width:850px){
+.hero{grid-template-columns:1fr;padding-top:55px}
+.services-grid,.process-grid,.connect-grid{grid-template-columns:repeat(2,1fr)}
+.about-layout{grid-template-columns:1fr}
+}
+@media(max-width:550px){
+nav{padding:12px}
+.logo-full{width:175px}
+.nav-links{display:none}
+.nav-btn{padding:8px 10px;font-size:9px}
+.hero{padding:45px 18px}
+section{padding:40px 18px}
+.services-grid,.process-grid,.connect-grid,.expertise-grid,.dash-grid{grid-template-columns:1fr}
+.auth-box{padding:25px 19px}
+#dashboard{padding:25px 15px}
+}
+@media(prefers-reduced-motion:reduce){
+*{scroll-behavior:auto!important;transition:none!important}
+}
+
+.nav-btn {
+  display: inline-block;
+  border: 1px solid var(--green);
+  padding: 11px 19px;
+  color: var(--green);
+  font-size: 13px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  background: rgba(0,255,156,.04);
+  transition: all .22s ease;
+  white-space: nowrap;
+  cursor: pointer;
+  box-shadow: 0 0 8px rgba(0,255,156,.08);
+  position: relative;
+  overflow: hidden;
+}
+
+.nav-btn:hover {
+  background: var(--green);
+  color: #00140b;
+  box-shadow:
+    0 0 10px rgba(0,255,156,.65),
+    0 0 25px rgba(0,255,156,.35),
+    0 0 40px rgba(0,255,156,.15);
+  transform: translateY(-2px);
+}
+
+.nav-btn:active {
+  transform: scale(.94);
+  background: var(--green);
+  color: #00140b;
+  box-shadow:
+    0 0 15px rgba(0,255,156,.9),
+    0 0 35px rgba(0,255,156,.55);
+}
+
+.nav-btn:focus-visible {
+  outline: 2px solid var(--cyan);
+  outline-offset: 4px;
+}
+
+</style>
 </head>
 
 <body>
-
 <div class="grid-bg"></div>
 
 <header>
-  <nav>
-    <a href="#home" class="logo" aria-label="Aryan Inovexa home">
-      <img
-        src="logo.svg"
-        alt="Aryan Inovexa Official Logo"
-        class="logo-full"
-        width="265"
-        height="46"
-      >
-    </a>
-
-    <div class="nav-links">
-      <a href="#home">Home</a>
-      <a href="#services">Services</a>
-      <a href="#about">About</a>
-      <a href="#expertise">Expertise</a>
-      <a href="#contact">Contact</a>
-    </div>
-
-    <a href="#contact" class="nav-btn">LET'S CONNECT ↗</a>
-  </nav>
+<nav>
+<a href="#home" aria-label="Aryan Inovexa home">
+<img src="logo.svg" alt="Aryan Inovexa" class="logo-full">
+</a>
+<div class="nav-links">
+<a href="#home">Home</a><a href="#services">Services</a>
+<a href="#about">About</a><a href="#expertise">Expertise</a>
+<a href="#contact">Contact</a>
+</div>
+<button class="nav-btn" id="loginOpen">LOGIN ↗</button>
+</nav>
 </header>
 
-<main>
-
-  <!-- HERO -->
-
-  <div class="hero" id="home">
-
-    <div>
-      <div class="eyebrow">
-        <span class="live-dot"></span>
-        CYBERSECURITY & DIGITAL INNOVATION
-      </div>
-
-      <h1>
-        THINK<br>
-        <span>SECURE.</span><br>
-        BUILD SMART.
-      </h1>
-
-      <p class="hero-description">
-        Aryan Inovexa is an independent digital technology brand
-        founded by Aryan Rana, exploring cybersecurity, ethical OSINT,
-        Python development, AI automation and modern web technologies.
-        Turning curiosity into practical digital solutions.
-      </p>
-
-      <div class="hero-buttons">
-        <a href="#services" class="btn btn-primary">
-          EXPLORE SERVICES ↗
-        </a>
-
-        <a href="#about" class="btn btn-secondary">
-          ABOUT THE FOUNDER
-        </a>
-      </div>
-    </div>
-
-    <div class="terminal">
-
-      <div class="terminal-top">
-        <div class="dots">
-          <i></i><i></i><i></i>
-        </div>
-        <span>inovexa_terminal</span>
-        <span>v2.0</span>
-      </div>
-
-      <div class="terminal-body">
-
-        <div class="terminal-title">
-          [ ARYAN INOVEXA ]
-        </div>
-
-        <div class="command">
-          root@inovexa:~$ initialize
-        </div>
-
-        <div class="success">[+] System initialized</div>
-        <div class="success">[+] Security mindset: ACTIVE</div>
-        <div class="success">[+] OSINT research: READY</div>
-        <div class="success">[+] Python development: READY</div>
-        <div class="success">[+] AI exploration: READY</div>
-        <div class="success">[+] Web development: READY</div>
-
-        <br>
-
-        <div class="command">
-          root@inovexa:~$ status
-        </div>
-
-        <div class="success">
-          [*] Learn. Build. Innovate.
-        </div>
-
-        <br>
-
-        <div class="command">
-          root@inovexa:~$ <span class="success">_</span>
-        </div>
-
-      </div>
-
-      <div class="terminal-footer">
-        <span>INOVEXA SYSTEM</span>
-        <span>● ACTIVE</span>
-      </div>
-
-    </div>
-  </div>
-
-  <!-- SERVICES -->
-
-  <section id="services">
-
-    <div class="section-tag">// WHAT WE DO</div>
-
-    <h2 class="section-title">
-      Technology. Security. Innovation.
-    </h2>
-
-    <p class="section-desc">
-      Exploring and developing practical digital solutions
-      across cybersecurity and modern technology.
-    </p>
-
-    <div class="services-grid">
-
-      <div class="service-card">
-        <div class="service-icon">⌘</div>
-        <h3>Cybersecurity</h3>
-        <p>
-          Defensive security concepts, security awareness,
-          vulnerability assessment learning and authorized
-          website security reviews.
-        </p>
-      </div>
-
-      <div class="service-card">
-        <div class="service-icon">⌕</div>
-        <h3>OSINT Research</h3>
-        <p>
-          Responsible research using publicly available
-          information and ethical digital investigation techniques.
-        </p>
-      </div>
-
-      <div class="service-card">
-        <div class="service-icon">&gt;_</div>
-        <h3>Python Development</h3>
-        <p>
-          Building useful Python utilities, automation scripts
-          and technology-focused research tools.
-        </p>
-      </div>
-
-      <div class="service-card">
-        <div class="service-icon">AI</div>
-        <h3>AI Automation</h3>
-        <p>
-          Exploring AI-powered workflows, intelligent assistants
-          and productivity-focused automation.
-        </p>
-      </div>
-
-      <div class="service-card">
-        <div class="service-icon">{ }</div>
-        <h3>Web Development</h3>
-        <p>
-          Creating modern, responsive websites with clean
-          layouts and user-friendly experiences.
-        </p>
-      </div>
-
-      <div class="service-card">
-        <div class="service-icon">◈</div>
-        <h3>Digital Solutions</h3>
-        <p>
-          Exploring creative technology projects, digital
-          experiences and practical solutions for modern challenges.
-        </p>
-      </div>
-
-    </div>
-  </section>
-
-  <!-- ABOUT FOUNDER -->
-
-  <section id="about">
-
-    <div class="section-tag">// ABOUT THE FOUNDER</div>
-
-    <h2 class="section-title">
-      The Mind Behind<br>Aryan Inovexa.
-    </h2>
-
-    <div class="about-layout">
-
-      <div class="about-main">
-
-        <div class="founder-label">
-          FOUNDER & CYBERSECURITY ENTHUSIAST
-        </div>
-
-        <h3>
-          Hi, I'm Aryan Rana.<br>
-          <span>Curious About Technology.</span>
-        </h3>
-
-        <p>
-          I'm Aryan Rana, founder of Aryan Inovexa,
-          an independent digital technology brand focused
-          on cybersecurity, web development and digital innovation.
-        </p>
-
-        <p>
-          My journey revolves around understanding how technology
-          works, exploring digital security and developing useful
-          tools through programming.
-        </p>
-
-        <p>
-          I enjoy working with Linux environments, networking
-          concepts, Python development, OSINT research and
-          modern web technologies.
-        </p>
-
-        <p>
-          Beyond learning, I aim to turn ideas into practical
-          projects and explore how cybersecurity and technology
-          can solve real-world problems.
-        </p>
-
-        <p>
-          Aryan Inovexa represents my vision of continuous
-          learning, responsible innovation and building a
-          future in technology.
-        </p>
-
-      </div>
-
-      <div class="about-side">
-
-        <div class="info-box">
-          <span>01 / BRAND IDENTITY</span>
-          <h4>Aryan Inovexa</h4>
-          <p>Independent digital technology brand</p>
-        </div>
-
-        <div class="info-box">
-          <span>02 / FOUNDER</span>
-          <h4>Aryan Rana</h4>
-          <p>Founder of Aryan Inovexa</p>
-        </div>
-
-        <div class="info-box">
-          <span>03 / SPECIALIZATION</span>
-          <h4>Cybersecurity & Technology</h4>
-          <p>Security research and digital innovation</p>
-        </div>
-
-        <div class="info-box">
-          <span>04 / VISION</span>
-          <h4>Continuous Innovation</h4>
-          <p>Learning, building and improving every day</p>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- EXPERTISE -->
-
-  <section id="expertise">
-
-    <div class="section-tag">// AREAS OF INTEREST</div>
-
-    <h2 class="section-title">
-      Exploring the Digital World.
-    </h2>
-
-    <p class="section-desc">
-      Technologies and concepts that shape my learning
-      and development journey.
-    </p>
-
-    <div class="expertise-grid">
-
-      <div class="expertise-item">
-        <strong>01 / NETWORKING</strong>
-        <p>
-          Network fundamentals, routing, DNS, firewalls
-          and network security.
-        </p>
-      </div>
-
-      <div class="expertise-item">
-        <strong>02 / LINUX</strong>
-        <p>
-          Linux environments, command-line tools
-          and system fundamentals.
-        </p>
-      </div>
-
-      <div class="expertise-item">
-        <strong>03 / SECURITY RESEARCH</strong>
-        <p>
-          Ethical security concepts, authorized testing
-          and defensive research.
-        </p>
-      </div>
-
-      <div class="expertise-item">
-        <strong>04 / PROGRAMMING</strong>
-        <p>
-          Python, C programming and practical
-          software development.
-        </p>
-      </div>
-
-      <div class="expertise-item">
-        <strong>05 / OSINT</strong>
-        <p>
-          Open-source intelligence and responsible
-          information research.
-        </p>
-      </div>
-
-      <div class="expertise-item">
-        <strong>06 / AI & WEB</strong>
-        <p>
-          AI-powered solutions, automation
-          and responsive website development.
-        </p>
-      </div>
-
-    </div>
-  </section>
-
-  <!-- APPROACH -->
-
-  <section id="approach">
-
-    <div class="section-tag">// OUR APPROACH</div>
-
-    <h2 class="section-title">
-      How We Think.
-    </h2>
-
-    <p class="section-desc">
-      Every meaningful solution starts with curiosity,
-      research and consistent improvement.
-    </p>
-
-    <div class="process-grid">
-
-      <div class="process-card">
-        <strong>01 / RESEARCH</strong>
-        <h3>Understand</h3>
-        <p>
-          Understand requirements, research technology
-          and identify opportunities.
-        </p>
-      </div>
-
-      <div class="process-card">
-        <strong>02 / BUILD</strong>
-        <h3>Create</h3>
-        <p>
-          Turn ideas into useful tools, websites
-          and digital solutions.
-        </p>
-      </div>
-
-      <div class="process-card">
-        <strong>03 / IMPROVE</strong>
-        <h3>Innovate</h3>
-        <p>
-          Learn from experience, improve quality
-          and explore new possibilities.
-        </p>
-      </div>
-
-    </div>
-
-    <div class="security-note">
-      <strong>Responsible Security:</strong>
-      All security testing and website reviews require
-      explicit authorization and an agreed scope.
-      Research respects privacy and applicable laws.
-    </div>
-
-  </section>
-
-  <!-- FIND ME ONLINE -->
-
-  <section id="connect">
-
-    <div class="section-tag">// FIND ME ONLINE</div>
-
-    <h2 class="section-title">
-      Connect & Explore.
-    </h2>
-
-    <p class="section-desc">
-      Follow my journey, explore my work and connect
-      through professional platforms.
-    </p>
-
-    <div class="connect-grid">
-
-      <a
-        class="connect-card"
-        href="https://github.com/aryanrana892"
-        target="_blank"
-        rel="noopener noreferrer"
-      >
-        <div>
-          <h3>GitHub</h3>
-          <p>Explore my development work and repositories.</p>
-        </div>
-        <span class="connect-arrow">↗</span>
-      </a>
-
-      <a
-        class="connect-card"
-        href="https://www.linkedin.com/in/aryan-rana-14b537412/"
-        target="_blank"
-        rel="noopener noreferrer"
-      >
-        <div>
-          <h3>LinkedIn</h3>
-          <p>Connect with me professionally.</p>
-        </div>
-        <span class="connect-arrow">↗</span>
-      </a>
-
-      <a
-        class="connect-card"
-        href="https://wa.me/919053189510"
-        target="_blank"
-        rel="noopener noreferrer"
-      >
-        <div>
-          <h3>WhatsApp</h3>
-          <p>Let's connect directly and discuss ideas or projects.</p>
-        </div>
-        <span class="connect-arrow">↗</span>
-      </a>
-
-    </div>
-  </section>
-
-  <!-- CONTACT -->
-
-  <section id="contact">
-
-    <div class="contact-box">
-
-      <div class="section-tag">// GET IN TOUCH</div>
-
-      <h2>
-        Let's Build Something<br>
-        <span>Innovative.</span>
-      </h2>
-
-      <p>
-        Interested in cybersecurity, web development
-        or digital innovation? Let's connect and
-        explore new possibilities.
-      </p>
-
-    </div>
-  </section>
-
+<main id="mainSite">
+<div class="hero" id="home">
+<div>
+<div class="eyebrow">● CYBERSECURITY & DIGITAL INNOVATION</div>
+<h1>THINK<br><span>SECURE.</span><br>BUILD SMART.</h1>
+<p class="hero-description">
+Aryan Inovexa is an independent digital technology brand founded by Aryan Rana, exploring cybersecurity, ethical OSINT, Python development, AI automation and modern web technologies. Turning curiosity into practical digital solutions.
+</p>
+<div class="hero-buttons">
+<a href="#services" class="btn btn-primary">EXPLORE SERVICES ↗</a>
+<a href="#about" class="btn btn-secondary">ABOUT THE FOUNDER</a>
+</div>
+</div>
+<div class="terminal">
+<div class="terminal-top"><span>● ● ●</span><span>inovexa_terminal</span><span>v2.0</span></div>
+<div class="terminal-body">
+<div class="terminal-title">[ ARYAN INOVEXA ]</div>
+<div class="command">root@inovexa:~$ initialize</div>
+<div class="success">[+] System initialized</div>
+<div class="success">[+] Security mindset: ACTIVE</div>
+<div class="success">[+] OSINT research: READY</div>
+<div class="success">[+] Python development: READY</div>
+<div class="success">[+] AI exploration: READY</div>
+<div class="success">[+] Web development: READY</div><br>
+<div class="command">root@inovexa:~$ status</div>
+<div class="success">[*] Learn. Build. Innovate.</div><br>
+<div class="command">root@inovexa:~$ _</div>
+</div>
+<div class="terminal-footer"><span>INOVEXA SYSTEM</span><span>● ACTIVE</span></div>
+</div>
+</div>
+
+<section id="services">
+<div class="section-tag">// WHAT WE DO</div>
+<h2 class="section-title">Technology. Security. Innovation.</h2>
+<p class="section-desc">Exploring and developing practical digital solutions across cybersecurity and modern technology.</p>
+<div class="services-grid">
+<div class="service-card"><div class="service-icon">⌘</div><h3>Cybersecurity</h3><p>Defensive security concepts, security awareness, vulnerability assessment learning and authorized website security reviews.</p></div>
+<div class="service-card"><div class="service-icon">⌕</div><h3>OSINT Research</h3><p>Responsible research using publicly available information and ethical digital investigation techniques.</p></div>
+<div class="service-card"><div class="service-icon">&gt;_</div><h3>Python Development</h3><p>Building useful Python utilities, automation scripts and technology-focused research tools.</p></div>
+<div class="service-card"><div class="service-icon">AI</div><h3>AI Automation</h3><p>Exploring AI-powered workflows, intelligent assistants and productivity-focused automation.</p></div>
+<div class="service-card"><div class="service-icon">{ }</div><h3>Web Development</h3><p>Creating modern, responsive websites with clean layouts and user-friendly experiences.</p></div>
+<div class="service-card"><div class="service-icon">◈</div><h3>Digital Solutions</h3><p>Exploring creative technology projects, digital experiences and practical solutions for modern challenges.</p></div>
+</div>
+</section>
+
+<section id="about">
+<div class="section-tag">// ABOUT THE FOUNDER</div>
+<h2 class="section-title">The Mind Behind<br>Aryan Inovexa.</h2>
+<div class="about-layout">
+<div class="about-main">
+<h3>Hi, I'm Aryan Rana.<br><span class="green">Curious About Technology.</span></h3>
+<p>I'm Aryan Rana, founder of Aryan Inovexa, an independent digital technology brand focused on cybersecurity, web development and digital innovation.</p>
+<p>My journey revolves around understanding how technology works, exploring digital security and developing useful tools through programming.</p>
+<p>I enjoy working with Linux environments, networking concepts, Python development, OSINT research and modern web technologies.</p>
+<p>Beyond learning, I aim to turn ideas into practical projects and explore how cybersecurity and technology can solve real-world problems.</p>
+<p>Aryan Inovexa represents my vision of continuous learning, responsible innovation and building a future in technology.</p>
+</div>
+<div class="about-side">
+<div class="info-box"><span>01 / BRAND IDENTITY</span><h4>Aryan Inovexa</h4><p>Independent digital technology brand</p></div>
+<div class="info-box"><span>02 / FOUNDER</span><h4>Aryan Rana</h4><p>Founder of Aryan Inovexa</p></div>
+<div class="info-box"><span>03 / SPECIALIZATION</span><h4>Cybersecurity & Technology</h4><p>Security research and digital innovation</p></div>
+<div class="info-box"><span>04 / VISION</span><h4>Continuous Innovation</h4><p>Learning, building and improving every day</p></div>
+</div>
+</div>
+</section>
+
+<section id="expertise">
+<div class="section-tag">// AREAS OF INTEREST</div>
+<h2 class="section-title">Exploring the Digital World.</h2>
+<p class="section-desc">Technologies and concepts that shape my learning and development journey.</p>
+<div class="expertise-grid">
+<div class="expertise-item"><strong>01 / NETWORKING</strong><p>Network fundamentals, routing, DNS, firewalls and network security.</p></div>
+<div class="expertise-item"><strong>02 / LINUX</strong><p>Linux environments, command-line tools and system fundamentals.</p></div>
+<div class="expertise-item"><strong>03 / SECURITY RESEARCH</strong><p>Ethical security concepts, authorized testing and defensive research.</p></div>
+<div class="expertise-item"><strong>04 / PROGRAMMING</strong><p>Python, C programming and practical software development.</p></div>
+<div class="expertise-item"><strong>05 / OSINT</strong><p>Open-source intelligence and responsible information research.</p></div>
+<div class="expertise-item"><strong>06 / AI & WEB</strong><p>AI-powered solutions, automation and responsive website development.</p></div>
+</div>
+</section>
+
+<section id="approach">
+<div class="section-tag">// OUR APPROACH</div>
+<h2 class="section-title">How We Think.</h2>
+<p class="section-desc">Every meaningful solution starts with curiosity, research and consistent improvement.</p>
+<div class="process-grid">
+<div class="process-card"><strong>01 / RESEARCH</strong><h3>Understand</h3><p>Understand requirements, research technology and identify opportunities.</p></div>
+<div class="process-card"><strong>02 / BUILD</strong><h3>Create</h3><p>Turn ideas into useful tools, websites and digital solutions.</p></div>
+<div class="process-card"><strong>03 / IMPROVE</strong><h3>Innovate</h3><p>Learn from experience, improve quality and explore new possibilities.</p></div>
+</div>
+<div class="security-note"><strong>Responsible Security:</strong> All security testing and website reviews require explicit authorization and an agreed scope. Research respects privacy and applicable laws.</div>
+</section>
+
+<section id="connect">
+<div class="section-tag">// FIND ME ONLINE</div>
+<h2 class="section-title">Connect & Explore.</h2>
+<p class="section-desc">Follow my journey, explore my work and connect through professional platforms.</p>
+<div class="connect-grid">
+<a class="connect-card" href="https://github.com/aryanrana892" target="_blank" rel="noopener noreferrer"><div><h3>GitHub</h3><p>Explore my development work and repositories.</p></div><span class="connect-arrow">↗</span></a>
+<a class="connect-card" href="https://www.linkedin.com/in/aryan-rana-14b537412/" target="_blank" rel="noopener noreferrer"><div><h3>LinkedIn</h3><p>Connect with me professionally.</p></div><span class="connect-arrow">↗</span></a>
+<a class="connect-card" href="https://wa.me/919053189510" target="_blank" rel="noopener noreferrer"><div><h3>WhatsApp</h3><p>Let's connect directly and discuss ideas or projects.</p></div><span class="connect-arrow">↗</span></a>
+</div>
+</section>
+
+<section id="contact">
+<div class="contact-box">
+<div class="section-tag">// GET IN TOUCH</div>
+<h2>Let's Build Something<br><span class="green">Innovative.</span></h2>
+<p>Interested in cybersecurity, web development or digital innovation? Let's connect and explore new possibilities.</p>
+</div>
+</section>
 </main>
 
-<!-- FOOTER -->
+<!-- DASHBOARD -->
+<div id="dashboard">
+<div class="dash-top">
+<div><h2 id="dashTitle">ACCOUNT DASHBOARD</h2><p id="dashEmail"></p></div>
+<div class="dash-actions">
+<button class="dash-btn" id="refreshDash">REFRESH</button>
+<button class="dash-btn" id="logoutBtn">LOG OUT ↗</button>
+</div>
+</div>
+<div class="dashboard-notice" id="dashNotice">Your account information and assigned work will appear here.</div>
+<div class="dash-grid" id="dashContent"></div>
+</div>
 
 <footer>
-
-  <img
-    src="favicon.svg"
-    width="24"
-    height="24"
-    alt="Aryan Inovexa logo"
-    style="vertical-align:middle"
-  >
-
-  © 2026 <span>ARYAN INOVEXA</span>.
-  All Rights Reserved.
-
-  <br>
-
-  Founded by Aryan Rana | Built with curiosity & technology.
-
-  <br>
-
-  <span>Official Website: Aryan Inovexa</span>
-
+<img src="favicon.svg" width="24" height="24" alt="Aryan Inovexa logo" style="vertical-align:middle">
+<br>© 2026 <span>ARYAN INOVEXA</span>. All Rights Reserved.
+<br>Founded by Aryan Rana | Built with curiosity & technology.
+<br><span>Official Website: Aryan Inovexa</span>
 </footer>
 
+<!-- AUTH MODAL -->
+<div class="auth-overlay" id="authOverlay" role="dialog" aria-modal="true" aria-labelledby="authTitle">
+<div class="auth-box">
+<button class="auth-close" id="authClose" aria-label="Close">×</button>
+<img src="logo.svg" alt="Aryan Inovexa" class="auth-logo">
+
+<div id="authForms">
+<h2 id="authTitle">WELCOME BACK</h2>
+<p class="auth-sub" id="authSubtitle">Sign in to your Aryan Inovexa account.</p>
+
+<form id="loginForm">
+<div class="auth-field"><label for="loginEmail">EMAIL ADDRESS</label><input id="loginEmail" type="email" autocomplete="email" required></div>
+<div class="auth-field"><label for="loginPassword">PASSWORD</label><input id="loginPassword" type="password" autocomplete="current-password" required></div>
+<button class="auth-submit" type="submit">LOGIN TO ACCOUNT</button>
+</form>
+
+<form id="signupForm" class="hidden">
+<div class="auth-field"><label for="signupName">FULL NAME</label><input id="signupName" type="text" maxlength="100" autocomplete="name" required></div>
+<div class="auth-field"><label for="signupEmail">EMAIL ADDRESS</label><input id="signupEmail" type="email" autocomplete="email" required></div>
+<div class="auth-field"><label for="signupPassword">PASSWORD (MINIMUM 12 CHARACTERS)</label><input id="signupPassword" type="password" minlength="12" autocomplete="new-password" required></div>
+<div class="auth-field"><label for="signupConfirm">CONFIRM PASSWORD</label><input id="signupConfirm" type="password" minlength="12" autocomplete="new-password" required></div>
+<button class="auth-submit" type="submit">CREATE ACCOUNT</button>
+</form>
+
+<form id="resetForm" class="hidden">
+<div class="auth-field"><label for="resetEmail">REGISTERED EMAIL</label><input id="resetEmail" type="email" autocomplete="email" required></div>
+<button class="auth-submit" type="submit">SEND RESET LINK</button>
+</form>
+
+<p class="auth-message" id="authMessage" aria-live="polite"></p>
+<div class="auth-switch" id="loginSwitch">
+Don't have an account? <button type="button" id="showSignup">Sign Up</button>
+<br><button type="button" id="showReset">Forgot Password?</button>
+</div>
+<div class="auth-switch hidden" id="signupSwitch">
+Already registered? <button type="button" id="showLogin">Login</button>
+</div>
+<div class="auth-switch hidden" id="resetSwitch">
+<button type="button" id="backLogin">Back to Login</button>
+</div>
+</div>
+</div>
+</div>
+
+<script>
+/* SUPABASE CONFIGURATION */
+const SUPABASE_URL = "https://wurzwbenhodjeoaelouc.supabase.co";
+const SUPABASE_KEY = "sb_publishable_aK--toUhQQeX-I0dx9bXNg__MFdBwGq";
+
+const supabaseClient = window.supabase.createClient(
+  SUPABASE_URL,
+  SUPABASE_KEY
+);
+
+/* ELEMENTS */
+const overlay = document.getElementById("authOverlay");
+const authMessage = document.getElementById("authMessage");
+const mainSite = document.getElementById("mainSite");
+const dashboard = document.getElementById("dashboard");
+const dashContent = document.getElementById("dashContent");
+
+let currentUser = null;
+let currentProfile = null;
+
+function showMessage(message, type="ok"){
+  authMessage.textContent = message;
+  authMessage.className = "auth-message " + type;
+}
+
+function setAuthMode(mode){
+  document.getElementById("loginForm").classList.toggle("hidden",mode!=="login");
+  document.getElementById("signupForm").classList.toggle("hidden",mode!=="signup");
+  document.getElementById("resetForm").classList.toggle("hidden",mode!=="reset");
+  document.getElementById("loginSwitch").classList.toggle("hidden",mode!=="login");
+  document.getElementById("signupSwitch").classList.toggle("hidden",mode!=="signup");
+  document.getElementById("resetSwitch").classList.toggle("hidden",mode!=="reset");
+  document.getElementById("authTitle").textContent =
+    mode==="signup"?"CREATE ACCOUNT":mode==="reset"?"RESET PASSWORD":"WELCOME BACK";
+  document.getElementById("authSubtitle").textContent =
+    mode==="signup"?"Create your Aryan Inovexa account.":
+    mode==="reset"?"We'll email you a secure password reset link.":
+    "Sign in to your Aryan Inovexa account.";
+  showMessage("");
+}
+
+function openAuth(mode="login"){
+  overlay.classList.add("active");
+  setAuthMode(mode);
+}
+function closeAuth(){overlay.classList.remove("active")}
+
+document.getElementById("loginOpen").addEventListener("click",()=>openAuth("login"));
+document.getElementById("authClose").addEventListener("click",closeAuth);
+document.getElementById("showSignup").addEventListener("click",()=>setAuthMode("signup"));
+document.getElementById("showLogin").addEventListener("click",()=>setAuthMode("login"));
+document.getElementById("showReset").addEventListener("click",()=>setAuthMode("reset"));
+document.getElementById("backLogin").addEventListener("click",()=>setAuthMode("login"));
+
+overlay.addEventListener("click",e=>{if(e.target===overlay)closeAuth()});
+
+/* LOGIN */
+document.getElementById("loginForm").addEventListener("submit",async e=>{
+  e.preventDefault();
+  const button=e.submitter;
+  button.disabled=true;
+  showMessage("Signing in...");
+  try{
+    const {data,error}=await supabaseClient.auth.signInWithPassword({
+      email:document.getElementById("loginEmail").value.trim(),
+      password:document.getElementById("loginPassword").value
+    });
+    if(error)throw error;
+    showMessage("Login successful.");
+    closeAuth();
+    await loadDashboard(data.user);
+  }catch(error){showMessage(error.message,"error")}
+  finally{button.disabled=false}
+});
+
+/* SIGNUP */
+document.getElementById("signupForm").addEventListener("submit",async e=>{
+  e.preventDefault();
+  const button=e.submitter;
+  const name=document.getElementById("signupName").value.trim();
+  const email=document.getElementById("signupEmail").value.trim();
+  const password=document.getElementById("signupPassword").value;
+  const confirm=document.getElementById("signupConfirm").value;
+
+  if(password!==confirm){showMessage("Passwords do not match.","error");return}
+  if(password.length<12){showMessage("Use at least 12 characters.","error");return}
+
+  button.disabled=true;
+  showMessage("Creating your account...");
+  try{
+    const {data,error}=await supabaseClient.auth.signUp({
+      email,password,
+      options:{
+        data:{full_name:name},
+        emailRedirectTo:window.location.origin + "/"
+      }
+    });
+    if(error)throw error;
+    if(data.session){
+      closeAuth();
+      await loadDashboard(data.user);
+    }else{
+      showMessage("Account created. Check your email and confirm your address before logging in.");
+      document.getElementById("signupForm").reset();
+    }
+  }catch(error){showMessage(error.message,"error")}
+  finally{button.disabled=false}
+});
+
+/* PASSWORD RESET */
+document.getElementById("resetForm").addEventListener("submit",async e=>{
+  e.preventDefault();
+  const button=e.submitter;
+  button.disabled=true;
+  try{
+    const email=document.getElementById("resetEmail").value.trim();
+    const {error}=await supabaseClient.auth.resetPasswordForEmail(email,{
+      redirectTo:window.location.origin + "/"
+    });
+    if(error)throw error;
+    showMessage("If the address is registered, a password reset email will be sent.");
+  }catch(error){showMessage(error.message,"error")}
+  finally{button.disabled=false}
+});
+
+/* SAFE TEXT DISPLAY */
+function safeText(value){
+  return String(value??"").replace(/[&<>"']/g,c=>({
+    "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"
+  }[c]));
+}
+function dateText(value){
+  if(!value)return "";
+  const d=new Date(value);
+  return Number.isNaN(d.getTime())?"":d.toLocaleString();
+}
+function addCard(title,content){
+  const card=document.createElement("div");
+  card.className="dash-card";
+  card.innerHTML="<h3>"+safeText(title)+"</h3>"+content;
+  dashContent.appendChild(card);
+}
+
+/* DASHBOARD */
+async function loadDashboard(user){
+  if(!user)return;
+  currentUser=user;
+  mainSite.style.display="none";
+  dashboard.style.display="block";
+  document.getElementById("dashEmail").textContent=user.email||"";
+  document.getElementById("dashNotice").textContent="Loading your secure account information...";
+  dashContent.innerHTML="";
+
+  const {data:profile,error}=await supabaseClient
+    .from("profiles")
+    .select("id,full_name,role,created_at")
+    .eq("id",user.id)
+    .single();
+
+  if(error){
+    document.getElementById("dashNotice").textContent=
+      "Could not load your profile: "+error.message;
+    return;
+  }
+
+  currentProfile=profile;
+  const role=profile.role||"user";
+  document.getElementById("dashTitle").textContent=
+    role.toUpperCase()+" DASHBOARD";
+  document.getElementById("dashNotice").textContent=
+    "Welcome, "+(profile.full_name||user.email)+". Your account role is "+role+".";
+  dashContent.innerHTML="";
+
+  if(role==="admin"){
+    await loadAdminDashboard();
+  }else{
+    await loadClientDashboard();
+  }
+}
+
+/* CLIENT AND NORMAL USER DASHBOARD */
+async function loadClientDashboard(){
+  const {data:projects,error:projectError}=await supabaseClient
+    .from("projects").select("*").eq("client_id",currentUser.id)
+    .order("created_at",{ascending:false});
+
+  addCard("MY PROJECTS",
+    projectError
+    ?"<p class='dash-status'>Unable to load projects: "+safeText(projectError.message)+"</p>"
+    :(projects?.length?projects.map(p=>
+      "<div class='dash-item'><strong>"+safeText(p.project_name)+"</strong>"+
+      "<small>Status: "+safeText(p.status)+"</small>"+
+      "<small>"+safeText(p.description||"")+"</small></div>"
+    ).join(""):"<p class='dash-status'>No projects assigned yet.</p>")
+  );
+
+  const {data:reports,error:reportError}=await supabaseClient
+    .from("reports").select("*").eq("client_id",currentUser.id)
+    .order("created_at",{ascending:false});
+
+  let reportHTML=reportError
+    ?"<p class='dash-status'>Unable to load reports: "+safeText(reportError.message)+"</p>"
+    :(reports?.length?reports.map(r=>
+      "<div class='dash-item'><strong>"+safeText(r.title)+"</strong>"+
+      "<small>"+safeText(r.description||"")+"</small>"+
+      (r.file_path?"<small><a class='green' href='"+safeText(r.file_path)+"' target='_blank' rel='noopener noreferrer'>Open report ↗</a></small>":"")+
+      "<small>"+safeText(dateText(r.created_at))+"</small></div>"
+    ).join(""):"<p class='dash-status'>No reports available yet.</p>");
+  addCard("MY REPORTS",reportHTML);
+
+  const {data:messages,error:messageError}=await supabaseClient
+    .from("messages").select("*").eq("client_id",currentUser.id)
+    .order("created_at",{ascending:true});
+
+  addCard("MESSAGES",
+    (messageError
+      ?"<p class='dash-status'>Unable to load messages: "+safeText(messageError.message)+"</p>"
+      :(messages?.length?messages.map(m=>
+        "<div class='dash-item'>"+safeText(m.message)+
+        "<small>"+(m.sender_id===currentUser.id?"You":"Admin")+" · "+safeText(dateText(m.created_at))+"</small></div>"
+      ).join(""):"<p class='dash-status'>No messages yet.</p>"))+
+    "<form class='dash-form' id='clientMessageForm'>"+
+    "<textarea id='clientMessageText' maxlength='5000' required placeholder='Write a message to the team...'></textarea>"+
+    "<button class='dash-btn' type='submit'>SEND MESSAGE</button></form>"+
+    "<p class='dash-status' id='clientMessageStatus'></p>"
+  );
+
+  const form=document.getElementById("clientMessageForm");
+  form.addEventListener("submit",async e=>{
+    e.preventDefault();
+    const message=document.getElementById("clientMessageText").value.trim();
+    if(!message)return;
+    const {error}=await supabaseClient.from("messages").insert({
+      client_id:currentUser.id,
+      sender_id:currentUser.id,
+      message
+    });
+    document.getElementById("clientMessageStatus").textContent=
+      error?"Message could not be sent: "+error.message:"Message sent.";
+    if(!error)await loadClientDashboard();
+  });
+}
+
+/* ADMIN DASHBOARD */
+async function loadAdminDashboard(){
+  const {data:profiles,error:profileError}=await supabaseClient
+    .from("profiles").select("id,full_name,role,created_at")
+    .order("created_at",{ascending:false});
+
+  addCard("REGISTERED ACCOUNTS",
+    profileError
+    ?"<p class='dash-status'>Unable to load accounts: "+safeText(profileError.message)+"</p>"
+    :(profiles?.length?profiles.map(p=>
+      "<div class='dash-item'><strong>"+safeText(p.full_name||"Unnamed user")+"</strong>"+
+      "<small>"+safeText(p.id)+"</small><small>Role: "+safeText(p.role)+"</small></div>"
+    ).join(""):"<p class='dash-status'>No accounts found.</p>")
+  );
+
+  const {data:projects,error:projectsError}=await supabaseClient
+    .from("projects").select("*").order("created_at",{ascending:false});
+
+  addCard("ALL PROJECTS",
+    projectsError
+    ?"<p class='dash-status'>Unable to load projects: "+safeText(projectsError.message)+"</p>"
+    :(projects?.length?projects.map(p=>
+      "<div class='dash-item'><strong>"+safeText(p.project_name)+"</strong>"+
+      "<small>Client ID: "+safeText(p.client_id)+"</small>"+
+      "<small>Status: "+safeText(p.status)+"</small></div>"
+    ).join(""):"<p class='dash-status'>No projects created yet.</p>")
+  );
+
+  const {data:allMessages,error:allMessagesError}=await supabaseClient
+    .from("messages").select("*").order("created_at",{ascending:false});
+
+  addCard("CLIENT MESSAGES",
+    allMessagesError
+    ?"<p class='dash-status'>Unable to load messages: "+safeText(allMessagesError.message)+"</p>"
+    :(allMessages?.length?allMessages.map(m=>
+      "<div class='dash-item'>"+safeText(m.message)+
+      "<small>Client ID: "+safeText(m.client_id)+"</small>"+
+      "<small>Sender: "+safeText(m.sender_id)+" · "+safeText(dateText(m.created_at))+"</small></div>"
+    ).join(""):"<p class='dash-status'>No messages yet.</p>")
+  );
+
+  const profileOptions=(profiles||[]).map(p=>
+    "<option value='"+safeText(p.id)+"'>"+
+    safeText(p.full_name||p.id)+" ("+safeText(p.role)+")</option>"
+  ).join("");
+
+  addCard("CREATE PROJECT",
+    "<form class='dash-form' id='projectForm'>"+
+    "<select id='projectClient' required><option value=''>Select client account</option>"+profileOptions+"</select>"+
+    "<input id='projectName' maxlength='150' required placeholder='Project name'>"+
+    "<textarea id='projectDescription' maxlength='3000' placeholder='Project description'></textarea>"+
+    "<select id='projectStatus'><option value='pending'>Pending</option><option value='in_progress'>In Progress</option><option value='completed'>Completed</option><option value='on_hold'>On Hold</option></select>"+
+    "<button class='dash-btn' type='submit'>CREATE PROJECT</button></form>"+
+    "<p class='dash-status' id='projectStatusText'></p>"
+  );
+
+  document.getElementById("projectForm").addEventListener("submit",async e=>{
+    e.preventDefault();
+    const {error}=await supabaseClient.from("projects").insert({
+      client_id:document.getElementById("projectClient").value,
+      project_name:document.getElementById("projectName").value.trim(),
+      description:document.getElementById("projectDescription").value.trim(),
+      status:document.getElementById("projectStatus").value
+    });
+    document.getElementById("projectStatusText").textContent=
+      error?"Could not create project: "+error.message:"Project created successfully.";
+    if(!error)await loadAdminDashboard();
+  });
+
+  addCard("ADD CLIENT REPORT",
+    "<form class='dash-form' id='reportForm'>"+
+    "<select id='reportClient' required><option value=''>Select client</option>"+profileOptions+"</select>"+
+    "<input id='reportTitle' maxlength='200' required placeholder='Report title'>"+
+    "<textarea id='reportDescription' maxlength='3000' placeholder='Report description'></textarea>"+
+    "<input id='reportFilePath' type='url' placeholder='Optional report URL (https://...)'>"+
+    "<button class='dash-btn' type='submit'>ADD REPORT</button></form>"+
+    "<p class='dash-status' id='reportStatusText'></p>"
+  );
+
+  document.getElementById("reportForm").addEventListener("submit",async e=>{
+    e.preventDefault();
+    const filePath=document.getElementById("reportFilePath").value.trim();
+    const {error}=await supabaseClient.from("reports").insert({
+      client_id:document.getElementById("reportClient").value,
+      title:document.getElementById("reportTitle").value.trim(),
+      description:document.getElementById("reportDescription").value.trim(),
+      file_path:filePath||null
+    });
+    document.getElementById("reportStatusText").textContent=
+      error?"Could not add report: "+error.message:"Report added successfully.";
+    if(!error)await loadAdminDashboard();
+  });
+
+  addCard("SEND CLIENT MESSAGE",
+    "<form class='dash-form' id='adminMessageForm'>"+
+    "<select id='messageClient' required><option value=''>Select client</option>"+profileOptions+"</select>"+
+    "<textarea id='adminMessageText' maxlength='5000' required placeholder='Write a message...'></textarea>"+
+    "<button class='dash-btn' type='submit'>SEND MESSAGE</button></form>"+
+    "<p class='dash-status' id='adminMessageStatus'></p>"
+  );
+
+  document.getElementById("adminMessageForm").addEventListener("submit",async e=>{
+    e.preventDefault();
+    const {error}=await supabaseClient.from("messages").insert({
+      client_id:document.getElementById("messageClient").value,
+      sender_id:currentUser.id,
+      message:document.getElementById("adminMessageText").value.trim()
+    });
+    document.getElementById("adminMessageStatus").textContent=
+      error?"Could not send message: "+error.message:"Message sent successfully.";
+    if(!error)await loadAdminDashboard();
+  });
+}
+
+/* SESSION RESTORE */
+async function restoreSession(){
+  const {data,error}=await supabaseClient.auth.getSession();
+  if(error){console.error(error);return}
+  if(data.session){
+    await loadDashboard(data.session.user);
+  }
+}
+
+/* AUTH STATE */
+supabaseClient.auth.onAuthStateChange((event,session)=>{
+  if(event==="PASSWORD_RECOVERY"){
+    openAuth("reset");
+    showMessage("Enter your new password after recovery is confirmed.");
+  }
+  if(event==="SIGNED_OUT"){
+    currentUser=null;
+    currentProfile=null;
+    dashboard.style.display="none";
+    mainSite.style.display="block";
+  }
+});
+
+/* LOGOUT AND REFRESH */
+document.getElementById("logoutBtn").addEventListener("click",async()=>{
+  const {error}=await supabaseClient.auth.signOut();
+  if(error)alert("Logout error: "+error.message);
+});
+document.getElementById("refreshDash").addEventListener("click",async()=>{
+  if(currentUser)await loadDashboard(currentUser);
+});
+
+/* PASSWORD UPDATE AFTER RESET LINK */
+const recoveryForm=document.createElement("form");
+recoveryForm.id="newPasswordForm";
+recoveryForm.className="hidden";
+recoveryForm.innerHTML=
+  "<div class='auth-field'><label for='newPassword'>NEW PASSWORD (MINIMUM 12 CHARACTERS)</label><input id='newPassword' type='password' minlength='12' required autocomplete='new-password'></div>"+
+  "<button class='auth-submit' type='submit'>UPDATE PASSWORD</button>";
+document.getElementById("authForms").appendChild(recoveryForm);
+
+recoveryForm.addEventListener("submit",async e=>{
+  e.preventDefault();
+  const password=document.getElementById("newPassword").value;
+  if(password.length<12){showMessage("Use at least 12 characters.","error");return}
+  const {error}=await supabaseClient.auth.updateUser({password});
+  if(error){showMessage(error.message,"error");return}
+  showMessage("Password updated. You can now use your new password.");
+  recoveryForm.reset();
+  recoveryForm.classList.add("hidden");
+  setAuthMode("login");
+});
+
+/* INITIALIZE */
+restoreSession();
+</script>
 </body>
 </html>
